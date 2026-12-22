@@ -30,10 +30,7 @@ public sealed class PaymentStore
                     throw new ArgumentException("This payment ID already belongs to a different amount.", nameof(amount));
                 }
 
-                if (!RetryPolicy.CanRetry(payment.Status))
-                {
-                    return false;
-                }
+                return false;
             }
 
             payment = new Payment(id, amount, attempts.Count + 1, PaymentStatus.Pending);
