@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/TestResults/
+*.trx
+.vs/
+.idea/
+*.suo
+*.user
+.dotnet/
+.nuget/
